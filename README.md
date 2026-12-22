@@ -50,8 +50,8 @@ The cross-validated and test scores agree closely.
 The dataset is not included in this repository. The notebook shows all saved results without it. To rerun the analysis, place the dataset at `data/SSE_updated.xlsx`, then:
 
 ```bash
-git clone https://github.com/JunaidHabibKhan/argyrodite-conductivity-ml.git
-cd argyrodite-conductivity-ml
+git clone https://github.com/JunaidHabibKhan/Li-Argyrodite-IonicConductivity-ML.git
+cd Li-Argyrodite-IonicConductivity-ML
 pip install -r requirements.txt
 cd notebooks
 jupyter notebook argyrodite_conductivity.ipynb
